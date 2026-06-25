@@ -49,7 +49,7 @@ src/
 
 ## Author
 
-**Atif**
+**Atif Ahmed **
 
 ## License
 
